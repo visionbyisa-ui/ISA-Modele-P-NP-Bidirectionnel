@@ -1,3 +1,4 @@
+ISA-Modele-P-NP-Bidirectionnel
 Approche de Résolution par Rencontre Bidirectionnelle et Jalons d'État (Modèle P↓ = NP↑)
 
 Auteure : Isabelle Savary — ISA (Integrative System Adapted)
